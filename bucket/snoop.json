@@ -1,10 +1,10 @@
 {
-    "version": "6.1.1",
+    "version": "6.2.0",
     "description": "Spy/browse the visual tree of a running application (without the need for a debugger) and change properties, view triggers, set breakpoints on property changes and more.",
     "homepage": "https://github.com/snoopwpf/snoopwpf",
     "license": "MS-PL",
-    "url": "https://github.com/snoopwpf/snoopwpf/releases/download/v6.1.1/snoop.6.1.1.zip",
-    "hash": "3ad283ff166c7424f1c22ffee17ca20b4974ff463dff46f67ddd8e8a3124ed77",
+    "url": "https://github.com/snoopwpf/snoopwpf/releases/download/v6.2.0/snoop.6.2.0.zip",
+    "hash": "e09f38c1bcf8ab121eceabb4a5dda54de4e770f06d0f035a815d9dbd02a8a4b3",
     "shortcuts": [
         [
             "Snoop.exe",
